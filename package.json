@@ -1,0 +1,20 @@
+{
+  "name": "bapal-playground",
+  "version": "1.1.0-stage1",
+  "private": true,
+  "description": "BAPAL Playground pure TypeScript semantic core (Stage 1 Round 1.1)",
+  "scripts": {
+    "clean": "node -e \"require('fs').rmSync('dist', { recursive: true, force: true })\"",
+    "build": "npm run clean && tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "check:stage0": "node scripts/check-all.js",
+    "check:core-r1": "npm run build && node scripts/check-core-round1-1.js && node scripts/check-core-round1-1-generated.js",
+    "check:all": "npm run check:stage0 && npm run check:core-r1"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

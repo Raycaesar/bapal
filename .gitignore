@@ -1,0 +1,5 @@
+# Generated build artifacts (TypeScript sources in core/ and adapters/ are authoritative)
+dist/
+
+# Dependencies (reproducible via committed package-lock.json + npm ci)
+node_modules/
